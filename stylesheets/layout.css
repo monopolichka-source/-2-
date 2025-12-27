@@ -1,0 +1,79 @@
+/* layout.css — сетка плаката */
+main.poster {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: minmax(120px, auto);
+  gap: 0;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0;
+}
+
+/* относительные контейнеры для декора */
+.pattern-top,
+.ornament,
+.bat-big,
+.bats-top,
+.logo {
+  position: relative;
+}
+
+/* заголовок — левый верх (шире) */
+.title {
+  grid-column: 1 / 3;
+  grid-row: 1 / 2;
+}
+
+/* верхний паттерн — ставим в колонку 3 */
+.pattern-top {
+  grid-column: 3 / 4;
+  grid-row: 1 / 2;
+}
+
+/* летучие мыши сверху — правый верх, только один ряд */
+.bats-top {
+  grid-column: 4 / 5;
+  grid-row: 1 / 2;
+}
+
+/* middle-row (строка: слоган / связка / большая мышь) — новая строка под шапкой */
+.middle-row {
+  grid-column: 1 / 5;
+  grid-row: 2 / 3;
+}
+
+.block.ornament{
+  display:flex;
+  justify-content:center;
+  padding-top:24px;
+  padding-bottom:24px;
+}
+
+.ornament-grid{
+  display:grid;
+
+  /* три ровных столбца */
+  grid-template-columns: repeat(3, 140px);
+
+  /* одинаковые зазоры */
+  column-gap: 40px;
+
+  /* общая высота элементов */
+  align-items:center;
+
+  /* не тянем во всю ширину */
+  width:max-content;
+}
+
+
+/* дата и время */
+.datetime {
+  grid-column: 2 / 3;
+  grid-row: 4 / 5;
+}
+
+/* футер */
+.footer {
+  grid-column: 1 / 5;
+  grid-row: 5 / 6;
+}

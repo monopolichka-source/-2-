@@ -1,0 +1,9 @@
+body {
+font-family: Arial, sans-serif;
+color: #000;
+}
+
+main.poster {
+  min-height: 100vh;
+  padding: 60px;
+}
